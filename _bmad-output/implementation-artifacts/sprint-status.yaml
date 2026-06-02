@@ -1,0 +1,92 @@
+# generated: 2026-05-28
+# last_updated: 2026-06-01
+# project: Metro Tower An Khánh
+# project_key: NOKEY
+# tracking_system: file-system
+# story_location: _bmad-output/implementation-artifacts
+#
+# STATUS DEFINITIONS:
+# ==================
+# Epic Status:
+#   - backlog: Epic not yet started
+#   - in-progress: Epic actively being worked on
+#   - done: All stories in epic completed
+#
+# Epic Status Transitions:
+#   - backlog -> in-progress: Automatically when first story is created (via create-story)
+#   - in-progress -> done: Manually when all stories reach 'done' status
+#
+# Story Status:
+#   - backlog: Story only exists in epic file
+#   - ready-for-dev: Story file created in stories folder
+#   - in-progress: Developer actively working on implementation
+#   - review: Ready for code review
+#   - done: Story completed
+#
+# Retrospective Status:
+#   - optional: Can be completed but not required
+#   - done: Retrospective has been completed
+#
+# WORKFLOW NOTES:
+# ===============
+# - Epic transitions to 'in-progress' automatically when first story is created
+# - Stories can be worked in parallel if team capacity allows
+# - Developer typically creates next story after previous one is 'done' to incorporate learnings
+# - Dev moves story to 'review', then runs code-review
+
+generated: 2026-05-28
+last_updated: 2026-06-01
+project: Metro Tower An Khánh
+project_key: NOKEY
+tracking_system: file-system
+story_location: _bmad-output/implementation-artifacts
+
+development_status:
+  epic-1: in-progress
+  1-1-thiet-lap-cau-truc-trang-responsive: done
+  1-2-tao-he-thong-cta-dung-lai: review
+  epic-1-retrospective: optional
+
+  epic-2: in-progress
+  2-1-hien-thi-hero-banner-dinh-vi-du-an: review
+  2-2-thu-lead-nhanh-tu-hero: review
+  epic-2-retrospective: optional
+
+  epic-3: in-progress
+  3-1-hien-thi-thong-so-tong-quan-dang-de-quet: review
+  epic-3-retrospective: optional
+
+  epic-4: backlog
+  4-1-hien-thi-danh-sach-loai-can-ho: backlog
+  4-2-cta-theo-tung-loai-can: backlog
+  epic-4-retrospective: optional
+
+  epic-5: backlog
+  5-1-trinh-bay-vi-tri-du-an: backlog
+  5-2-khu-vuc-ban-do-hoac-so-do-ket-noi: backlog
+  epic-5-retrospective: optional
+
+  epic-6: backlog
+  6-1-nhom-tien-ich-theo-cum-trai-nghiem: backlog
+  6-2-lam-noi-bat-tang-5-tien-ich-tap-trung: backlog
+  epic-6-retrospective: optional
+
+  epic-7: backlog
+  7-1-hien-thi-co-cau-phan-tang-toa-nha: backlog
+  7-2-nhan-manh-mat-do-khoang-10-can-tang: backlog
+  epic-7-retrospective: optional
+
+  epic-8: backlog
+  8-1-tao-section-nhan-chinh-sach-ban-hang: backlog
+  8-2-cta-nhan-chinh-sach: backlog
+  epic-8-retrospective: optional
+
+  epic-9: backlog
+  9-1-xay-dung-form-dang-ky-lead: backlog
+  9-2-validate-va-trang-thai-form: backlog
+  epic-9-retrospective: optional
+
+  epic-10: backlog
+  10-1-gan-hook-tracking-cho-cta-va-form: backlog
+  10-2-kiem-thu-responsive-va-noi-dung: backlog
+  epic-10-retrospective: optional
